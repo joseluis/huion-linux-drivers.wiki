@@ -12,7 +12,7 @@ The default example is configured for a specific setup with 3 monitors, with the
    [Left:2560x1440] - [Middle:1920x1080] - [Right:1920x1080](TABLET)
 ```
 
-Take a look to the 3 of the config.ini file, where diffeente multi-monitor configurations are defined:
+Take a look to the 3 of the `config.ini` file, where diffeente multi-monitor configurations are defined:
 
 ```
 # 3 MONITOR SETUPS                                                               
